@@ -20,7 +20,7 @@ def load_data():
   #Menggabungkan tabel
   data = fakta.merge(waktu, on="ID Waktu", validate="many_to_one")
   data = data.merge(produk, o…
-[08:19, 12/2/2026] Rasyid Sains Data: if pilih_cabang != "Semua":df = df[df["Nama_Cabang"] == pilih_cabang]
+if pilih_cabang != "Semua":df = df[df["Nama_Cabang"] == pilih_cabang]
 if pilih_kategori != "Semua":df = df[df["Kategori"] == pilih_kategori]
 
 # Fungsi format angka Indonesia
