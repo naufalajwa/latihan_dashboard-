@@ -8,7 +8,8 @@ st.set_page_config(page_title="Dashboard Penjualan", layout="wide")
 st.title("Dashboard Penjualan")
 st.caption("Sales Performance Analysis | Januari-Juni 2026")
 
-file = Path(_file_).parent / "13. Data Pejualan Latihan.xlsx"
+file = Path(__file__).parent / "13. Data Pejualan Latihan.xlsx"
+
 @st.cache_data
 def load_data():
   waktu = pd.read_excel(file, sheet_name="Dimensi Waktu")
