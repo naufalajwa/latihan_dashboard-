@@ -9,7 +9,6 @@ st.title("Dashboard Penjualan")
 st.caption("Sales Performance Analysis | Januari-Juni 2026")
 
 file = Path(__file__).parent / "13. Data Pejualan Latihan.xlsx"
-
 @st.cache_data
 def load_data():
   waktu = pd.read_excel(file, sheet_name="Dimensi Waktu")
